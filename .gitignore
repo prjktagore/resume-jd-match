@@ -1,0 +1,10 @@
+# Composer dependencies
+/vendor/
+
+# Local database
+/database/database.sqlite
+
+
+# IDE files
+.vs/
+.env
