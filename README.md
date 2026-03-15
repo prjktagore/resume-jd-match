@@ -109,11 +109,11 @@ A **regex-based extraction method** is used to reliably extract the score from t
 
 ## Core Features
 
-✔ Resume upload (TXT and PDF supported)
-✔ Job description input
-✔ AI-generated match score
-✔ AI explanation of match quality
-✔ Suggestions to improve the resume
+- Resume upload (TXT and PDF supported)
+- Job description input
+- AI-generated match score
+- AI explanation of match quality
+- Suggestions to improve the resume
 
 ---
 
